@@ -46,6 +46,5 @@ Business Insights
 - Consumer segment contributed the highest sales.
 - Canon imageCLASS 2200 Advanced Copier was the top-performing product.
 
-## Dashboard Preview
 
 
